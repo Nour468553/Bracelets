@@ -1,0 +1,75 @@
+body{background: url(braclet.bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 1px;
+}
+
+
+
+.sz{font-size: 55px;
+    color: peru;
+}
+
+.jp{
+    transform: translatey(-20px);
+    transition: 1s;
+}
+
+.b1{
+   text-align: center;
+   
+}
+
+
+
+.wp{
+    font-size: 100px;}
+
+.wp:hover{
+
+    font-size: 100px;
+    background-color: aliceblue;
+}
+
+.wp:active{
+
+    font-size: 100px;
+    background-color: aliceblue;
+}
+
+.cr{text-align: center;
+    font-size: 20px;
+
+}
+
+.btn{
+    display: block;
+    margin: auto;
+}
+
+.btn:hover{
+    font-size: 15px;
+    background: beige;
+    cursor: pointer;
+}
+
+.btn:active{
+    font-size: 15px;
+    background: beige;
+    cursor: pointer;
+}
+
+.ban{
+    cursor: not-allowed;
+    display: block;
+    margin: auto;
+}
+
+.normal{
+    text-align: center;
+}
+
+.blue{
+    color: blue;
+    font-size: 100px;
+}
